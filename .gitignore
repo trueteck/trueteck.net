@@ -1,0 +1,23 @@
+# project-specific
+
+# Intellij
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# misc
+*.~
+*.bk
+*.bak
+*.log
+*.old
+*.orig
+*.swp
+*.un~
