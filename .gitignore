@@ -1,4 +1,13 @@
 # project-specific
+.astro/
+.terraform/
+.wrangler/
+build/
+node_modules/
+.env
+*.tfvars
+*.tfstate
+*.tfstate.backup
 
 # Intellij
 .idea/

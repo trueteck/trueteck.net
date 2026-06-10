@@ -1,0 +1,9 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "trueteck-net"
+compatibility_date = "2026-05-30"
+# account_id = ""
+compatibility_flags = []
+pages_build_output_dir = "build"
+
+[placement]
+mode = "smart"
